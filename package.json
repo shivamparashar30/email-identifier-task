@@ -1,0 +1,25 @@
+{
+  "name": "email-verifier",
+  "version": "1.0.0",
+  "description": "Email verification module with SMTP validation and typo detection",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "dev": "node src/index.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "email",
+    "verification",
+    "smtp",
+    "validation",
+    "dns",
+    "mx"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
